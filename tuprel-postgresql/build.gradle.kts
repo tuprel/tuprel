@@ -17,9 +17,9 @@ tasks.named<JavaCompile>("compileIntegrationTestJava") {
 dependencies {
     api(project(":tuprel-runtime"))
     implementation(project(":tuprel-sql"))
-    runtimeOnly("org.postgresql:postgresql:42.7.14")
+    runtimeOnly("org.postgresql:postgresql:42.7.15")
 
-    integrationTestImplementation("org.postgresql:postgresql:42.7.14")
+    integrationTestImplementation("org.postgresql:postgresql:42.7.15")
     integrationTestImplementation("org.testcontainers:testcontainers-postgresql:2.0.5")
 }
 
