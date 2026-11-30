@@ -20,8 +20,8 @@ dependencies {
     implementation(project(":tuprel-codegen-java"))
     implementation(project(":tuprel-migrate"))
     implementation(project(":tuprel-migrate-postgresql"))
-    runtimeOnly("org.postgresql:postgresql:42.7.14")
-    integrationTestImplementation("org.postgresql:postgresql:42.7.14")
+    runtimeOnly("org.postgresql:postgresql:42.7.15")
+    integrationTestImplementation("org.postgresql:postgresql:42.7.15")
     integrationTestImplementation("org.testcontainers:testcontainers-postgresql:2.0.5")
 }
 

@@ -15,7 +15,7 @@ dependencies {
     api(project(":tuprel-runtime"))
     implementation(project(":tuprel-postgresql"))
     implementation("org.springframework.boot:spring-boot-autoconfigure:4.1.2")
-    integrationTestImplementation("org.postgresql:postgresql:42.7.14")
+    integrationTestImplementation("org.postgresql:postgresql:42.7.15")
     integrationTestImplementation("org.testcontainers:testcontainers-postgresql:2.0.5")
 }
 
